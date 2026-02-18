@@ -1,0 +1,7 @@
+{
+  "openops.configuration.title": "OpenOPs Configs",
+  "openops.configuration.section.openops.common.toml": "OpenOPs Configs",
+  "openops.configuration.section.openops.common.toml.title": "OpenOPs Configs",
+  "openops.configuration.webhookUrl": "Discord Webhook URL",
+  "openops.configuration.logToConsole": "Log to Console"
+}
